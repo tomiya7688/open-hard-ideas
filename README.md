@@ -265,6 +265,15 @@ GitHub Actions等で自動実行できる場合は、
 
 - [#1 USB Mass Storage → SATA Device Bridge](https://github.com/tomiya7688/open-hard-ideas/issues/1) — **Lv0**
 
+
+## ライセンス
+
+このリポジトリの内容（文書、設計データ、ツールを含む）は、[CERN Open Hardware Licence Version 2 - Strongly Reciprocal（CERN-OHL-S-2.0）](LICENSE) で公開します。
+
+- 内容を使う、改変する、配布する場合は、このライセンスに従ってください。
+- このリポジトリの内容を元にしたプロジェクトで、Tomiya7688 に手伝いを依頼する場合は、事前に相談してください。
+- このリポジトリの内容を元に製品を販売する場合は、連絡をいただけると嬉しいです。
+
 ---
 
 **思いついたら、まず Issue へ。**
