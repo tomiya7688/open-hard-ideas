@@ -8,6 +8,7 @@
 ## このページの使い方
 
 - 製品案の全体像を知りたい: [README](../README.md) の「Levels」を読みます。
+- 作業を始める順番と判断基準を知りたい: [実装者の作業の流れ](WORKFLOW.md) を読みます。
 - 作業の種類に合う資料を選びたい: [AI作業の入口ガイド](AI_WORK_GUIDE.md) を読みます。
 - 文章を書く: [文書ルール](DOCUMENT_RULES.md) を読みます。
 - 製品仕様を書く（Lv1）: [製品READMEテンプレート](PRODUCT_SPEC_TEMPLATE.md) を使います。
@@ -23,6 +24,7 @@
 
 | 文書 | 何が分かるか | 状態 | 最終確認日 |
 | --- | --- | --- | --- |
+| [実装者の作業の流れ](WORKFLOW.md) | 作業前のPR確認、Issueの優先度と段階（案・設計・詳細）、評価 | 最新 | 2026-12-17 |
 | [AI作業の入口ガイド](AI_WORK_GUIDE.md) | 作業の種類ごとに最初に読む資料、探索の止め方 | 最新 | 2026-12-17 |
 | [文書ルール](DOCUMENT_RULES.md) | README・Issue・仕様書の書き方 | 最新 | - |
 | [製品READMEテンプレート](PRODUCT_SPEC_TEMPLATE.md) | Lv1へ昇格するときの製品README構成 | 最新 | - |
