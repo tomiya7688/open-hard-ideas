@@ -28,6 +28,7 @@
 | [AI作業の入口ガイド](AI_WORK_GUIDE.md) | 作業の種類ごとに最初に読む資料、探索の止め方 | 最新 | 2026-12-17 |
 | [文書ルール](DOCUMENT_RULES.md) | README・Issue・仕様書の書き方 | 最新 | - |
 | [製品READMEテンプレート](PRODUCT_SPEC_TEMPLATE.md) | Lv1へ昇格するときの製品README構成 | 最新 | - |
+| [USB→SATA変換器（共通仕様）](designs/usb-sata-bridge/README.md) | 両案で共有するUSB側・ATAコマンド処理・起動要件・切り替え境界 | 提案 | 2026-12-18 |
 
 ## 関連する規則（リポジトリ直下・`.claude/`）
 
