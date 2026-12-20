@@ -12,6 +12,9 @@ import sys
 from pathlib import Path
 
 TARGETS = {"haiku": 95.0, "sonnet": 4.0, "opus": 1.0}
+# 判定に必要な最小件数と、目標からの許容差（ポイント）。拒否フックも同じ値を使う
+MIN_CALLS = 20
+TOLERANCE = 5.0
 OTHER = "その他"
 DEFAULT_LOG = Path(".claude") / "agent-usage.jsonl"
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -115,8 +118,8 @@ def print_table(counts):
 def main(argv=None):
     parser = argparse.ArgumentParser(description="サブエージェントの使用頻度を検査する")
     parser.add_argument("log", nargs="?", help="ログのパス（省略時はリポジトリ直下の .claude/agent-usage.jsonl）")
-    parser.add_argument("--min-calls", type=int, default=20, help="判定に必要な最小件数（既定 20）")
-    parser.add_argument("--tolerance", type=float, default=5.0, help="目標からの許容差（ポイント、既定 5）")
+    parser.add_argument("--min-calls", type=int, default=MIN_CALLS, help=f"判定に必要な最小件数（既定 {MIN_CALLS}）")
+    parser.add_argument("--tolerance", type=float, default=TOLERANCE, help=f"目標からの許容差（ポイント、既定 {TOLERANCE}）")
     args = parser.parse_args(argv)
 
     path = Path(args.log) if args.log else REPO_ROOT / DEFAULT_LOG
