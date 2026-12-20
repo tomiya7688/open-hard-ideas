@@ -27,7 +27,8 @@
 | 仕様を確定する（Lv0 → Lv1） | [README「Levels」のLv1](../README.md) | [製品READMEテンプレート](PRODUCT_SPEC_TEMPLATE.md) |
 | 文書（README・Issue・仕様書）を書く | [文書ルール](DOCUMENT_RULES.md) | 作業の種類に合う見出しテンプレート |
 | 設計書を作成・更新する | [目次](README.md) | `.claude/cloud-rules/DESIGN_DOCS_RULES.md` |
-| Issueの優先度・運用を決める | [Issue運用ルール](../.github/CONTRIBUTING.md) | P0は緊急性の根拠を必ず確認 |
+| Issueの優先度・運用を決める | [Issue運用ルール](../.github/CONTRIBUTING.md)、[作業の流れ 2〜3節](WORKFLOW.md)（先頭行の書式、案→設計→詳細の分け方） | P0は緊急性の根拠を必ず確認 |
+| 案をIssueにする・設計Issueを立てる | [作業の流れ 3節](WORKFLOW.md)（案・設計・詳細の段階） | 案と設計Issueを混ぜない |
 | 検査・CIを確認する | [CI設定](../.github/workflows/ci.yml) | `tools/check_docs.py`、`tools/check_links.py` |
 | Lv2（設計・実装）の資料を探す | `Src/lv2/<product-name>/` | まだ存在しません。作成時にこの表へ行を追加します。 |
 | Lv3（シミュレーション）の資料を探す | `Src/lv3/<product-name>/` | まだ存在しません。作成時にこの表へ行を追加します。 |
