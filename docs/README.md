@@ -29,6 +29,7 @@
 | [文書ルール](DOCUMENT_RULES.md) | README・Issue・仕様書の書き方 | 最新 | - |
 | [製品READMEテンプレート](PRODUCT_SPEC_TEMPLATE.md) | Lv1へ昇格するときの製品README構成 | 最新 | - |
 | [USB→SATA変換器（共通仕様）](designs/usb-sata-bridge/README.md) | 両案で共有するUSB側・ATAコマンド処理・起動要件・切り替え境界 | 提案 | 2026-12-18 |
+| [再構成型AI半導体の仮想実装（Lv0 仕様）](designs/reconfig-ai-chip/README.md) | 回路の書き換えと推論の整合性（新規性の主張の範囲） | 提案 | 2026-12-23 |
 
 ## 関連する規則（リポジトリ直下・`.claude/`）
 
