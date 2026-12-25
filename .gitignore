@@ -1,2 +1,3 @@
 .claude/agent-usage.jsonl
 __pycache__/
+.claude/work-batch.jsonl

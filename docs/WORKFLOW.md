@@ -167,6 +167,22 @@ python3 tools/check_agent_usage.py
 4. 完了した作業の分だけ、候補を補充します（作業の数を、8〜12件に戻します）。
 5. 候補が無くなるまで、2〜4を繰り返します。
 
+### 台帳による強制
+
+並列の守り方は、台帳（`tools/batch_ledger.py`）で仕組み化しています。
+
+- **開始**: 候補から選んだ項目を、`start` で登録します。
+  `python3 tools/batch_ledger.py start --items <JSONファイル>`
+  項目は `{"id": "...", "kind": "pr_handle|pr_create|design|implement|evaluate|issue_review|train", "title": "..."}` の配列です。
+- **件数**: 8〜12件を必須にします。8件未満の時は `--shortfall-reason` で、候補が尽きた理由を必ず書きます。
+- **完了**: 項目ごとに `close` で閉じます。
+  `python3 tools/batch_ledger.py close --id <id> --status done`
+  作業を完了できない時は `--status blocked --reason <理由>` で閉じます（理由は必須）。
+- **確認**: `python3 tools/batch_ledger.py status` で未完了の件数を見ます（未完了があれば終了コード1）。
+- **停止の防止**: 未完了の項目が残っている間は、Stop フック（`.claude/hooks/enforce_batch.py`）がターンの終了を拒否します。
+
+台帳は `.claude/work-batch.jsonl` に書き、Git 管理の外に置きます。
+
 ### 守ること
 
 - 同じファイルを複数の作業で同時に編集しません。
